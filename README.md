@@ -2,7 +2,7 @@
 
 Research prototype. Not a medical or diagnostic tool.
 
-Author: [your name], B.Tech AI and Data Science, Ramco Institute of Technology
+Author: Poojashri, B.Tech AI and Data Science, Ramco Institute of Technology
 
 ## Question
 Does a lower predicted epigenetic age after reprogramming reliably indicate rejuvenation, or does it
