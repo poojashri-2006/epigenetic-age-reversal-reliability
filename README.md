@@ -32,6 +32,20 @@ depend on the clock, the cell type and the noise in the measurement?
   conditions showed a consistent multi-clock reduction (both from a single experiment), 6 showed replicate
   disagreement under a first-pass rule, and none of the 8 GSE142439 donors exceeded control variation.
 
+## Figures
+
+Blood models, leave-one-cohort-out validation:
+
+![Actual vs predicted age](results/figures/fig_actual_vs_predicted.png)
+![Cohort-wise MAE](results/figures/fig_cohort_mae.png)
+
+Published clocks against control-cell variation:
+
+![GSE142439 donors vs control range](results/figures/fig_gse142439_vs_control.png)
+![GSE54848 fibroblast to iPSC time course](results/figures/fig_gse54848_timecourse.png)
+![Clock error on untreated fibroblasts](results/figures/fig_clock_error_fibroblasts.png)
+![Replicate experiments of the same donor and length](results/figures/fig_replicate_experiments.png)
+
 ## Limitations
 - The noise floor comes from 3 donors and is borrowed across protocols, cell types and normalisation methods.
 - The report categories use thresholds I chose (3 of 5 clocks, 2 clocks for replicate disagreement); they are not validated.
