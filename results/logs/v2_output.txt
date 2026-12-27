@@ -1,0 +1,52 @@
+Boston ENet      n= 35 MAE=3.38 RMSE=4.17 r=0.976 R2=0.945 slope=-0.051
+Boston MLP-ens   n= 35 MAE=3.35 RMSE=3.88 r=0.984 R2=0.952 slope=-0.101
+UCSD ENet        n=304 MAE=5.05 RMSE=6.52 r=0.925 R2=0.786 slope=-0.169
+UCSD MLP-ens     n=304 MAE=7.84 RMSE=9.65 r=0.871 R2=0.532 slope=-0.353
+USC ENet         n=139 MAE=3.22 RMSE=4.02 r=0.892 R2=0.788 slope=-0.172
+USC MLP-ens      n=139 MAE=3.36 RMSE=4.19 r=0.882 R2=0.770 slope=-0.182
+Utah ENet        n=178 MAE=3.94 RMSE=5.24 r=0.937 R2=0.855 slope=-0.110
+Utah MLP-ens     n=178 MAE=4.20 RMSE=5.35 r=0.940 R2=0.849 slope=-0.158
+ALL ENet         n=656 MAE=4.27 RMSE=5.61 r=0.927 R2=0.855 slope=-0.175
+ALL MLP-ens      n=656 MAE=5.66 RMSE=7.44 r=0.879 R2=0.744 slope=-0.306
+mean ensemble SD (years), held-out cohorts: 1.24
+
+Treated-Normal change, enet (years):
+person
+1   -3.27
+2    0.70
+3    1.56
+4   -0.36
+5   -1.24
+6    3.26
+7    6.88
+8    2.00
+
+Treated-Normal change, mlp (years):
+person
+1   -1.60
+2   -0.96
+3   -0.68
+4   -1.10
+5   -0.23
+6    0.20
+7    2.29
+8    1.61
+
+MLP ensemble SD on GSE142439 (years):
+                                title  age      enet       mlp  mlp_sd
+      Person 1 SkinFibroblasts Normal 61.0 67.000000 69.699997    13.0
+     Person 1 SkinFibroblasts Treated 61.0 63.700001 68.099998    12.9
+      Person 2 SkinFibroblasts Normal 61.0 55.200001 60.000000    10.6
+     Person 2 SkinFibroblasts Treated 61.0 55.900002 59.099998     9.6
+      Person 3 SkinFibroblasts Normal 69.0 61.200001 61.700001    10.5
+     Person 3 SkinFibroblasts Treated 69.0 62.700001 61.000000    10.8
+      Person 4 SkinFibroblasts Normal 67.0 72.400002 72.000000    10.3
+     Person 4 SkinFibroblasts Treated 67.0 72.000000 70.900002     9.9
+ Person 5 VeinEndothelialCells Normal 48.0 22.200001 32.299999    12.1
+Person 5 VeinEndothelialCells Treated 48.0 20.900000 32.000000    12.6
+ Person 6 VeinEndothelialCells Normal 47.0 28.400000 52.000000    15.8
+Person 6 VeinEndothelialCells Treated 47.0 31.700001 52.200001    15.8
+ Person 7 VeinEndothelialCells Normal 49.0 27.600000 37.900002    13.7
+Person 7 VeinEndothelialCells Treated 49.0 34.400002 40.200001    13.7
+ Person 8 VeinEndothelialCells Normal 49.0 49.500000 56.400002    13.0
+Person 8 VeinEndothelialCells Treated 49.0 51.500000 58.000000    13.1

@@ -1,0 +1,25 @@
+done Boston
+done UCSD
+done USC
+done Utah
+
+Spearman correlation with Mahalanobis distance (held-out blood, n=656):
+  abs_err_enet   rho=0.237  p=8.5e-10
+  abs_err_mlp    rho=0.382  p=2.9e-24
+  disagree       rho=0.314  p=1.8e-16
+  mlp_sd         rho=0.231  p=2.3e-09
+  age_dev        rho=0.234  p=1.2e-09
+
+Mean by distance group (top 10% vs rest):
+       abs_err_enet  abs_err_mlp  disagree  mlp_sd
+mahal                                             
+False          4.05         5.15      2.55     1.2
+True           6.23        10.25      5.16     1.6
+
+Five farthest blood samples:
+      gsm source  age  mahal
+GSM990423   UCSD 81.0  15.90
+GSM990595   UCSD 90.0  13.35
+GSM990452   UCSD 61.0  12.32
+GSM990422   UCSD 74.0  11.91
+GSM989889   UCSD 62.0  11.58

@@ -1,0 +1,26 @@
+=== 1. GSE40279 sample key ===
+(655, 3)
+['1', '1001', '5815284001_R01C01']
+   1  1001  5815284001_R01C01
+0  2  1002  5815284001_R02C01
+1  3  1003  5815284001_R03C01
+2  4  1004  5815284001_R04C01
+3  5  1005  5815284001_R05C01
+4  6  1006  5815284001_R06C01
+
+=== 2. GSE142439 sample metadata ===
+!Sample_title [['Person 1 SkinFibroblasts Normal', 'Person 1 SkinFibroblasts Treated', 'Person 2 SkinFibroblasts Normal', 'Person 2 SkinFibroblasts Treated', 'Person 3 SkinFibroblasts Normal', 'Person 3 SkinFibroblasts Treated', 'Person 4 SkinFibroblasts Normal', 'Person 4 SkinFibroblasts Treated', 'Person 5 VeinEndothelialCells Normal', 'Person 5 VeinEndothelialCells Treated', 'Person 6 VeinEndothelialCells Normal', 'Person 6 VeinEndothelialCells Treated', 'Person 7 VeinEndothelialCells Normal', 'Person 7 VeinEndothelialCells Treated', 'Person 8 VeinEndothelialCells Normal', 'Person 8 VeinEndothelialCells Treated']]
+!Sample_source_name_ch1 [['Person 1 SkinFibroblasts Normal', 'Person 1 SkinFibroblasts Treated', 'Person 2 SkinFibroblasts Normal', 'Person 2 SkinFibroblasts Treated', 'Person 3 SkinFibroblasts Normal', 'Person 3 SkinFibroblasts Treated', 'Person 4 SkinFibroblasts Normal', 'Person 4 SkinFibroblasts Treated', 'Person 5 VeinEndothelialCells Normal', 'Person 5 VeinEndothelialCells Treated', 'Person 6 VeinEndothelialCells Normal', 'Person 6 VeinEndothelialCells Treated', 'Person 7 VeinEndothelialCells Normal', 'Person 7 VeinEndothelialCells Treated', 'Person 8 VeinEndothelialCells Normal', 'Person 8 VeinEndothelialCells Treated']]
+!Sample_characteristics_ch1 [['individual: 1', 'individual: 1', 'individual: 2', 'individual: 2', 'individual: 3', 'individual: 3', 'individual: 4', 'individual: 4', 'individual: 5', 'individual: 5', 'individual: 6', 'individual: 6', 'individual: 7', 'individual: 7', 'individual: 8', 'individual: 8'], ['age: 61', 'age: 61', 'age: 61', 'age: 61', 'age: 69', 'age: 69', 'age: 67', 'age: 67', 'age: 48', 'age: 48', 'age: 47', 'age: 47', 'age: 49', 'age: 49', 'age: 49', 'age: 49'], ['cell type: skin fibroblasts', 'cell type: skin fibroblasts', 'cell type: skin fibroblasts', 'cell type: skin fibroblasts', 'cell type: skin fibroblasts', 'cell type: skin fibroblasts', 'cell type: skin fibroblasts', 'cell type: skin fibroblasts', 'cell type: vein endothelial cells', 'cell type: vein endothelial cells', 'cell type: vein endothelial cells', 'cell type: vein endothelial cells', 'cell type: vein endothelial cells', 'cell type: vein endothelial cells', 'cell type: vein endothelial cells', 'cell type: vein endothelial cells'], ['treatmentstatus: Normal', 'treatmentstatus: Treated', 'treatmentstatus: Normal', 'treatmentstatus: Treated', 'treatmentstatus: Normal', 'treatmentstatus: Treated', 'treatmentstatus: Normal', 'treatmentstatus: Treated', 'treatmentstatus: Normal', 'treatmentstatus: Treated', 'treatmentstatus: Normal', 'treatmentstatus: Treated', 'treatmentstatus: Normal', 'treatmentstatus: Treated', 'treatmentstatus: Normal', 'treatmentstatus: Treated'], ['Sex: Male', 'Sex: Male', 'Sex: Male', 'Sex: Male', 'Sex: Male', 'Sex: Male', 'Sex: Female', 'Sex: Female', 'Sex: Female', 'Sex: Female', 'Sex: Female', 'Sex: Female', 'Sex: Female', 'Sex: Female', 'Sex: Female', 'Sex: Female'], ['dnamage: 60.71511227', 'dnamage: 60.85994822', 'dnamage: 56.01490364', 'dnamage: 56.33526874', 'dnamage: 46.06874587', 'dnamage: 44.17415536', 'dnamage: 70.98830597', 'dnamage: 65.04631117', 'dnamage: 37.19020838', 'dnamage: 31.87463357', 'dnamage: 24.87358643', 'dnamage: 24.40211263', 'dnamage: 50.50737144', 'dnamage: 42.22197751', 'dnamage: 74.91211169', 'dnamage: 69.18455993'], ['dnamageskinbloodclock: 48.64121993', 'dnamageskinbloodclock: 47.38973504', 'dnamageskinbloodclock: 49.43605088', 'dnamageskinbloodclock: 46.27676988', 'dnamageskinbloodclock: 57.62751347', 'dnamageskinbloodclock: 58.0042782', 'dnamageskinbloodclock: 66.06669511', 'dnamageskinbloodclock: 65.82624167', 'dnamageskinbloodclock: 25.80936848', 'dnamageskinbloodclock: 22.05649545', 'dnamageskinbloodclock: 36.77821611', 'dnamageskinbloodclock: 33.88743192', 'dnamageskinbloodclock: 34.21668559', 'dnamageskinbloodclock: 35.960104', 'dnamageskinbloodclock: 64.93475754', 'dnamageskinbloodclock: 63.32946004']]
+
+=== 3. GSE142439 matrix ===
+(866091, 16)
+            GSM4227385  GSM4227386  GSM4227387  GSM4227388
+ID_REF                                                    
+cg00000029    0.192582    0.229640    0.084506    0.102028
+cg00000103    0.050515    0.040341    0.329022    0.189790
+cg00000109    0.617563    0.642911    0.612092    0.488234
+
+=== 4. GSE40279 beta file (peek) ===
+(5, 657)
+['ID_REF', 'X1001', 'X1002', 'X1003', 'X1004']

@@ -1,0 +1,242 @@
+ethnicity  Caucasian - European  Hispanic - Mexican
+source                                             
+Boston                       35                   0
+UCSD                        256                  48
+USC                           1                 138
+Utah                        134                  44 
+
+plate   1   2   3   5   6   8   9   10  11
+source                                    
+Boston   0  18   0   0   0   0   0  17   0
+UCSD    90   0   0   0   0  81  48   0  85
+USC      0   1   0  46  92   0   0   0   0
+Utah     0  65  69  44   0   0   0   0   0 
+
+        count  mean   std   min   25%   50%   75%    max
+source                                                  
+Boston   35.0  52.0  18.0  19.0  38.0  50.0  68.0   86.0
+UCSD    304.0  70.0  14.1  23.0  62.0  72.5  79.0  101.0
+USC     139.0  55.5   8.8  26.0  50.0  57.0  61.5   81.0
+Utah    178.0  62.9  13.8  28.0  52.2  64.0  73.0   92.0 
+
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.328784e+01, tolerance: 1.015e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.847021e+01, tolerance: 1.001e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.638281e+01, tolerance: 1.069e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.097046e+01, tolerance: 1.020e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.720557e+01, tolerance: 8.841e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.546802e+01, tolerance: 1.015e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.022681e+01, tolerance: 1.001e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.141309e+01, tolerance: 1.020e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.925928e+01, tolerance: 1.069e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.188501e+01, tolerance: 8.841e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.973462e+01, tolerance: 1.015e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 5.264673e+01, tolerance: 1.001e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.973804e+01, tolerance: 1.020e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.890234e+01, tolerance: 1.069e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.376465e+01, tolerance: 8.841e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.287292e+01, tolerance: 1.015e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.768726e+01, tolerance: 1.001e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.575049e+01, tolerance: 1.020e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.695288e+01, tolerance: 1.069e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.953149e+01, tolerance: 8.841e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.900854e+01, tolerance: 1.015e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 5.060852e+01, tolerance: 8.841e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.245410e+01, tolerance: 1.020e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.301758e+01, tolerance: 1.069e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.328906e+01, tolerance: 1.001e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.350476e+01, tolerance: 8.841e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.370837e+01, tolerance: 1.069e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.552999e+02, tolerance: 1.259e+01
+  model = cd_fast.enet_coordinate_descent(
+Boston     n= 35 MAE=2.92 RMSE=3.71 r=0.981 R2=0.956 resid-vs-age slope=-0.108
+   probes with nonzero weight: 2845, alpha=0.0033
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.568359e+00, tolerance: 5.557e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.194641e+01, tolerance: 5.145e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.661316e+00, tolerance: 4.958e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 5.883972e+00, tolerance: 4.609e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 5.274231e+00, tolerance: 4.031e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 8.399536e+00, tolerance: 5.557e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.115234e+01, tolerance: 5.145e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 9.978394e+00, tolerance: 4.958e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 9.301880e+00, tolerance: 5.557e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.438879e+01, tolerance: 5.145e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.368652e+01, tolerance: 5.557e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.258850e+01, tolerance: 5.145e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.300281e+02, tolerance: 6.156e+00
+  model = cd_fast.enet_coordinate_descent(
+UCSD       n=304 MAE=5.54 RMSE=7.14 r=0.917 R2=0.744 resid-vs-age slope=-0.203
+   probes with nonzero weight: 2376, alpha=0.0031
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.215845e+01, tolerance: 9.708e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.273315e+01, tolerance: 8.444e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.700415e+01, tolerance: 1.004e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.592627e+01, tolerance: 9.708e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.526917e+01, tolerance: 8.444e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.441052e+01, tolerance: 9.939e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.936621e+01, tolerance: 9.708e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.897571e+01, tolerance: 1.004e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.674255e+02, tolerance: 1.187e+01
+  model = cd_fast.enet_coordinate_descent(
+USC        n=139 MAE=2.92 RMSE=3.70 r=0.906 R2=0.820 resid-vs-age slope=-0.153
+   probes with nonzero weight: 3125, alpha=0.0035
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 8.407227e+00, tolerance: 7.869e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.283154e+01, tolerance: 7.682e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.507739e+01, tolerance: 9.201e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.310181e+01, tolerance: 9.306e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.448364e+01, tolerance: 9.201e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.775439e+01, tolerance: 7.869e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.718286e+01, tolerance: 7.682e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.991455e+01, tolerance: 9.306e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.768066e+01, tolerance: 9.201e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.614014e+01, tolerance: 7.869e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.422314e+01, tolerance: 7.682e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.427393e+01, tolerance: 9.306e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.319995e+01, tolerance: 7.682e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.331323e+01, tolerance: 7.869e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.986792e+01, tolerance: 9.306e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.566638e+01, tolerance: 9.201e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.748987e+01, tolerance: 7.682e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.247302e+01, tolerance: 7.869e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.667139e+01, tolerance: 9.306e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.243176e+01, tolerance: 9.201e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.959180e+01, tolerance: 7.682e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.552966e+01, tolerance: 7.869e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.765974e+02, tolerance: 1.081e+01
+  model = cd_fast.enet_coordinate_descent(
+Utah       n=178 MAE=3.64 RMSE=4.89 r=0.947 R2=0.874 resid-vs-age slope=-0.113
+   probes with nonzero weight: 2667, alpha=0.0036
+ALL        n=656 MAE=4.33 RMSE=5.81 r=0.925 R2=0.844 resid-vs-age slope=-0.193
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.719238e+01, tolerance: 9.259e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.518213e+01, tolerance: 1.194e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.938501e+01, tolerance: 1.215e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.455127e+01, tolerance: 9.259e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.562524e+01, tolerance: 1.153e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.292761e+01, tolerance: 9.259e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.472681e+01, tolerance: 1.215e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.967773e+01, tolerance: 1.194e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.764722e+01, tolerance: 9.259e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.343994e+01, tolerance: 1.159e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.013232e+01, tolerance: 1.153e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.805884e+01, tolerance: 1.215e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.597437e+01, tolerance: 9.259e+00
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.871875e+01, tolerance: 1.194e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.086328e+01, tolerance: 1.159e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.431274e+01, tolerance: 1.153e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.617554e+01, tolerance: 1.215e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.183374e+01, tolerance: 1.153e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.665088e+01, tolerance: 1.215e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.704932e+01, tolerance: 1.194e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.817188e+01, tolerance: 1.159e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.099426e+01, tolerance: 1.194e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.066870e+01, tolerance: 1.159e+01
+  model = cd_fast.enet_coordinate_descent(
+C:\Users\pooja\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py:840: ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.014189e+03, tolerance: 1.422e+01
+  model = cd_fast.enet_coordinate_descent(
+
+                                 title  age  pred_age
+      Person 1 SkinFibroblasts Normal 61.0 81.500000
+     Person 1 SkinFibroblasts Treated 61.0 80.300003
+      Person 2 SkinFibroblasts Normal 61.0 68.800003
+     Person 2 SkinFibroblasts Treated 61.0 67.900002
+      Person 3 SkinFibroblasts Normal 69.0 66.699997
+     Person 3 SkinFibroblasts Treated 69.0 65.599998
+      Person 4 SkinFibroblasts Normal 67.0 76.400002
+     Person 4 SkinFibroblasts Treated 67.0 75.900002
+ Person 5 VeinEndothelialCells Normal 48.0 41.400002
+Person 5 VeinEndothelialCells Treated 48.0 40.599998
+ Person 6 VeinEndothelialCells Normal 47.0 63.900002
+Person 6 VeinEndothelialCells Treated 47.0 62.500000
+ Person 7 VeinEndothelialCells Normal 49.0 51.400002
+Person 7 VeinEndothelialCells Treated 49.0 52.500000
+ Person 8 VeinEndothelialCells Normal 49.0 70.099998
+Person 8 VeinEndothelialCells Treated 49.0 70.699997

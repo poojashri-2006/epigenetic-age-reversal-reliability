@@ -1,0 +1,30 @@
+probes in the all-data Elastic Net: 670
+blood (in-sample, so about 2 percent by construction): 0.021
+
+GSE54848, contributions relative to Day 0:
+group  outside_1_99pct  mean_max_abs_z  pull_younger_yrs  pull_older_yrs  net_yrs
+ Day0             0.60       42.480000            -11.79           11.79    -0.00
+ Day3             0.59       42.330002            -33.06           31.17    -1.88
+ Day7             0.59       42.430000            -29.89           28.75    -1.14
+Day11             0.57       36.520000            -44.60           35.24    -9.35
+Day15             0.55       27.340000            -80.58           47.41   -33.18
+Day20             0.63       35.320000           -210.59          124.61   -85.98
+Day28             0.65       34.240002           -221.85          133.62   -88.23
+   p1             0.66       40.310001           -233.07          135.12   -97.95
+   p2             0.68       41.770000           -238.02          138.33   -99.70
+   p3             0.67       41.299999           -243.38          146.55   -96.84
+   H9             0.66       43.080002           -241.92          141.35  -100.57
+201B7             0.70       42.230000           -261.58          150.97  -110.61
+
+Day11: strongest pulls younger: {'cg19776793': -1.7, 'cg24436715': -1.4, 'cg10418289': -1.3, 'cg06388350': -1.0, 'cg04277993': -1.0}
+Day11: strongest pulls older: {'cg08905130': 0.9, 'cg00059652': 1.1, 'cg16181396': 1.1, 'cg20367218': 1.3, 'cg22950598': 1.6}
+
+Day28: strongest pulls younger: {'cg24436715': -9.5, 'cg02867102': -8.0, 'cg07996594': -5.2, 'cg02204637': -4.6, 'cg01910639': -3.9}
+Day28: strongest pulls older: {'cg10891482': 3.6, 'cg22637865': 3.7, 'cg07181952': 4.8, 'cg11067179': 6.2, 'cg20367218': 7.0}
+
+GSE142439, fraction of model probes outside the blood 1-99% range:
+cell                  trt    
+SkinFibroblasts       Normal     0.685
+                      Treated    0.684
+VeinEndothelialCells  Normal     0.688
+                      Treated    0.691

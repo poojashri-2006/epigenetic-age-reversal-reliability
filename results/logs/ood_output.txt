@@ -1,0 +1,24 @@
+Boston   held-out Mahalanobis: median=3.47 p95=5.58 max=6.33
+UCSD     held-out Mahalanobis: median=4.48 p95=6.95 max=15.90
+USC      held-out Mahalanobis: median=3.16 p95=4.15 max=5.20
+Utah     held-out Mahalanobis: median=3.64 p95=5.09 max=9.81
+ALL held-out blood: median=3.79 p95=6.16 max=15.90
+
+GSE142439 Mahalanobis distance (fraction of held-out blood samples closer than this sample):
+                                title     mahal  pct_blood_below
+      Person 1 SkinFibroblasts Normal 23.820000              1.0
+     Person 1 SkinFibroblasts Treated 23.870001              1.0
+      Person 2 SkinFibroblasts Normal 22.610001              1.0
+     Person 2 SkinFibroblasts Treated 22.549999              1.0
+      Person 3 SkinFibroblasts Normal 22.129999              1.0
+     Person 3 SkinFibroblasts Treated 22.340000              1.0
+      Person 4 SkinFibroblasts Normal 22.389999              1.0
+     Person 4 SkinFibroblasts Treated 22.420000              1.0
+ Person 5 VeinEndothelialCells Normal 23.209999              1.0
+Person 5 VeinEndothelialCells Treated 23.469999              1.0
+ Person 6 VeinEndothelialCells Normal 24.000000              1.0
+Person 6 VeinEndothelialCells Treated 24.090000              1.0
+ Person 7 VeinEndothelialCells Normal 23.200001              1.0
+Person 7 VeinEndothelialCells Treated 23.129999              1.0
+ Person 8 VeinEndothelialCells Normal 21.790001              1.0
+Person 8 VeinEndothelialCells Treated 21.690001              1.0

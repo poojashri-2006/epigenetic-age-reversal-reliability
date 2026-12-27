@@ -1,0 +1,44 @@
+metadata samples without beta column: 0
+shared probes: 441216 of 866091 in GSE142439
+GSE40279 X: (656, 441216) | GSE142439 X: (16, 441216)
+NaN fraction GSE40279: 0.0
+NaN fraction GSE142439: 0.0
+beta range GSE40279: 0.0 0.9995843768119812
+beta range GSE142439: 0.0022198866394345 0.991050923321067
+count    656.000000
+mean      64.035061
+std       14.736681
+min       19.000000
+25%       54.000000
+50%       65.000000
+75%       75.000000
+max      101.000000
+Name: age, dtype: float64
+gender
+F    338
+M    318 
+
+ethnicity
+Caucasian - European    426
+Hispanic - Mexican      230 
+
+source
+UCSD      304
+Utah      178
+USC       139
+Boston     35 
+
+plate
+6     92
+1     90
+5     90
+11    85
+2     84
+8     81
+3     69
+9     48
+10    17 
+
+tissue
+whole blood    656 
+

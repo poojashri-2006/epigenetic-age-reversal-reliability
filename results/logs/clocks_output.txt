@@ -1,0 +1,125 @@
+● building AnnData object …
+● AnnData: 16 samples × 866093 features · no missing values
+● predict_age · 1 clock · cpu · running…
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+● predict_age · 1 clock · 16 samples · 1.6s · cpu · results in adata.obs
+  ● horvath2013 (1.6s)
+    ⎿ ⚠ 19 out of 353 features (5.38%) are missing: ['cg02654291', 
+'cg02972551', 'cg09785172'], etc.
+[GSE142439] horvath2013: percent of clock CpGs missing = 5.38243626062323
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 16 samples · 1.7s · cpu · results in adata.obs
+  ● hannum (1.7s)
+    ⎿ ⚠ 6 out of 71 features (8.45%) are missing: ['cg24079702', 'cg14361627', 
+'cg07927379'], etc.
+[GSE142439] hannum: percent of clock CpGs missing = 8.450704225352112
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 16 samples · 0.8s · cpu · results in adata.obs
+  ● skinandblood (0.8s)
+[GSE142439] skinandblood: percent of clock CpGs missing = 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 16 samples · 4.6s · cpu · results in adata.obs
+  ● dnamphenoage (4.6s)
+[GSE142439] dnamphenoage: percent of clock CpGs missing = 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 16 samples · 0.8s · cpu · results in adata.obs
+  ● altumage (0.8s)
+    ⎿ ⚠ 9 out of 20318 features (0.04%) are missing: ['cg11654620', 
+'cg13326338', 'cg14329157'], etc.
+[GSE142439] altumage: percent of clock CpGs missing = 0.04429569839551137
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 16 samples · 0.7s · cpu · results in adata.obs
+  ● grimage2 (0.7s)
+    ⎿ ⚠ research use only
+[GSE142439] grimage2: percent of clock CpGs missing = 0.0
+
+Predicted age per sample (years):
+                                title  age  horvath2013  hannum  skinandblood  dnamphenoage  altumage  grimage2
+      Person 1 SkinFibroblasts Normal 61.0         59.5    50.0          48.6          35.6      60.6      69.1
+     Person 1 SkinFibroblasts Treated 61.0         57.4    48.0          47.4          38.2      60.1      73.0
+      Person 2 SkinFibroblasts Normal 61.0         63.3    26.6          49.4           6.9      60.8      77.3
+     Person 2 SkinFibroblasts Treated 61.0         63.4    26.5          46.3           6.8      60.6      73.1
+      Person 3 SkinFibroblasts Normal 69.0         50.0    37.0          57.6          38.5      44.0      91.4
+     Person 3 SkinFibroblasts Treated 69.0         48.9    38.2          58.0          41.2      45.7      92.8
+      Person 4 SkinFibroblasts Normal 67.0         76.8    20.1          66.1          54.6      65.6      76.8
+     Person 4 SkinFibroblasts Treated 67.0         71.3    17.1          65.8          53.2      63.6      79.1
+ Person 5 VeinEndothelialCells Normal 48.0         42.6    48.4          25.8           6.2      24.7      54.9
+Person 5 VeinEndothelialCells Treated 48.0         39.9    51.9          22.1           3.4      21.2      59.8
+ Person 6 VeinEndothelialCells Normal 47.0         28.2    70.1          36.8          18.6      32.3      61.9
+Person 6 VeinEndothelialCells Treated 47.0         26.5    69.5          33.9          14.5      32.2      60.4
+ Person 7 VeinEndothelialCells Normal 49.0         57.7    71.4          34.2           4.7      23.2      61.9
+Person 7 VeinEndothelialCells Treated 49.0         47.4    74.4          36.0          -0.1      21.3      55.9
+ Person 8 VeinEndothelialCells Normal 49.0         76.3    80.6          64.9          29.3      19.5      56.7
+Person 8 VeinEndothelialCells Treated 49.0         71.0    79.2          63.3          29.9      20.2      59.0
+
+Treated - Normal change per donor (years):
+        horvath2013  hannum  skinandblood  dnamphenoage  altumage  grimage2  range_across_clocks
+person                                                                                          
+1             -2.11   -2.00         -1.25          2.60     -0.51      3.86                 5.97
+2              0.11   -0.03         -3.16         -0.14     -0.22     -4.19                 4.30
+3             -1.08    1.18          0.38          2.70      1.74      1.33                 3.78
+4             -5.50   -2.99         -0.24         -1.41     -2.07      2.33                 7.83
+5             -2.74    3.54         -3.75         -2.82     -3.55      4.89                 8.64
+6             -1.69   -0.67         -2.89         -4.14     -0.07     -1.43                 4.07
+7            -10.30    2.95          1.74         -4.85     -1.89     -6.00                13.26
+8             -5.25   -1.43         -1.61          0.57      0.69      2.26                 7.51
+mean change: {'horvath2013': -3.57, 'hannum': 0.07, 'skinandblood': -1.35, 'dnamphenoage': -0.94, 'altumage': -0.74, 'grimage2': 0.38}
+donors with negative change: {'horvath2013': 7, 'hannum': 5, 'skinandblood': 6, 'dnamphenoage': 5, 'altumage': 6, 'grimage2': 3} of 8
+
+Check vs authors' dnamage: r=0.979, mean abs diff=4.64 years
+
+Check vs authors' dnamageskinbloodclock: r=1.000, mean abs diff=0.00 years
+● building AnnData object …
+● AnnData: 30 samples × 485577 features · 0.09% input values missing
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 0.1s · cpu · results in adata.obs
+  ● horvath2013 (0.1s)
+[GSE54848] horvath2013: percent of clock CpGs missing = 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 0.0s · cpu · results in adata.obs
+  ● hannum (0.0s)
+[GSE54848] hannum: percent of clock CpGs missing = 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 0.0s · cpu · results in adata.obs
+  ● skinandblood (0.0s)
+[GSE54848] skinandblood: percent of clock CpGs missing = 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 0.0s · cpu · results in adata.obs
+  ● dnamphenoage (0.0s)
+[GSE54848] dnamphenoage: percent of clock CpGs missing = 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 0.0s · cpu · results in adata.obs
+  ● altumage (0.0s)
+[GSE54848] altumage: percent of clock CpGs missing = 0.0
+
+GSE54848 group means (years; no chronological age is available):
+ID_REF  horvath2013  hannum  skinandblood  dnamphenoage  altumage
+group                                                            
+Day0           53.5     0.0           9.4          51.7      54.3
+Day3           58.5     3.0          11.4          46.6      46.2
+Day7           46.9     7.9           9.9          50.0      40.2
+Day11          31.6    15.8           8.0          32.1      27.0
+Day15          13.9    13.6           2.6          14.8      12.4
+Day20          -0.1   -14.0          -0.8         -50.9       1.3
+Day28          -0.4   -13.4          -0.9         -46.2      -0.3
+p1             -0.3   -21.7          -0.9         -52.9       0.2
+p2             -0.3   -23.0          -0.9         -54.7      -0.2
+p3             -0.3   -19.8          -0.9         -44.1       0.1
+H9              0.2   -19.3          -0.9         -28.3       1.8
+201B7          -0.2   -18.8          -0.9         -41.8       0.2
+
+Change vs Day0 mean:
+ID_REF  horvath2013  hannum  skinandblood  dnamphenoage  altumage
+group                                                            
+Day0            0.0     0.0           0.0           0.0       0.0
+Day3            4.9     3.0           2.0          -5.2      -8.1
+Day7           -6.7     7.9           0.4          -1.7     -14.1
+Day11         -21.9    15.8          -1.4         -19.7     -27.3
+Day15         -39.7    13.6          -6.8         -37.0     -41.9
+Day20         -53.6   -14.0         -10.2        -102.7     -53.0
+Day28         -54.0   -13.5         -10.3         -97.9     -54.6
+p1            -53.9   -21.8         -10.3        -104.7     -54.1
+p2            -53.8   -23.1         -10.3        -106.5     -54.5
+p3            -53.9   -19.9         -10.3         -95.8     -54.2
+H9            -53.4   -19.4         -10.3         -80.1     -52.5
+201B7         -53.8   -18.8         -10.4         -93.5     -54.1

@@ -1,0 +1,9 @@
+data/
+*.npy
+*.rds
+processed/*beta*
+processed/enet_coefficients_by_model.csv
+__pycache__/
+venv/
+.Rhistory
+.RData*

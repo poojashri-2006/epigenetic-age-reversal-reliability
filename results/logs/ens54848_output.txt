@@ -1,0 +1,32 @@
+trained network 1
+trained network 2
+trained network 3
+trained network 4
+trained network 5
+
+Group means:
+             mlp  mlp_sd  mahal  spread
+group                                  
+Day0   48.799999    10.2   20.7     2.2
+Day3   48.400002    10.8   20.9     5.1
+Day7   48.299999     9.9   20.2     7.6
+Day11  41.500000     9.7   20.3    16.1
+Day15  21.299999     9.7   22.0    22.7
+Day20 -23.100000    12.7   32.3    37.2
+Day28 -37.799999    12.0   33.8    36.5
+p1    -38.900002    12.9   35.7    38.5
+p2    -40.099998    12.8   36.0    39.0
+p3    -43.799999    12.4   36.9    36.7
+H9    -39.700001    13.3   35.8    34.5
+201B7 -49.799999    13.2   39.1    39.7
+
+all 30 (n=30):
+  rho(mlp_sd, mahal) = 0.84
+  rho(mlp_sd, spread) = 0.75
+  rho(mahal, spread) = 0.83
+
+intermediates days 3-20 (n=12):
+  rho(mlp_sd, mahal) = 0.69
+  rho(mlp_sd, spread) = 0.06
+  rho(mlp_sd, day) = 0.09
+  rho(mahal, spread) = 0.48

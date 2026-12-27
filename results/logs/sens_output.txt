@@ -1,0 +1,12 @@
+Replicate comparison (experiments of the same donor and length), per clock:
+flip = opposite signs; wide = the two experiments differ by more than the control span
+O2 13d: sign flips=2, wide gaps=2, flip AND wide=1
+O3 13d: sign flips=0, wide gaps=1, flip AND wide=0
+O3 15d: sign flips=3, wide gaps=2, flip AND wide=2
+O3 17d: sign flips=3, wide gaps=3, flip AND wide=3
+
+Leave-one-donor-out control range (GSE142439 values outside / 40; GSE165179 effects outside / 65):
+without O1: n_pairs=14, GSE142439 outside=0, GSE165179 outside=33
+without O2: n_pairs=14, GSE142439 outside=0, GSE165179 outside=33
+without O3: n_pairs=14, GSE142439 outside=1, GSE165179 outside=31
+all donors: GSE142439 outside=0, GSE165179 outside=29

@@ -1,0 +1,15 @@
+clocks used: ['horvath2013', 'hannum', 'skinandblood', 'dnamphenoage', 'altumage']
+ person  younger  older   net  gross  clock_range  clock_sd
+      1   -15.31  12.04 -3.27  27.34         4.70      1.93
+      2   -24.99  25.69  0.70  50.68         3.27      1.39
+      3   -12.45  14.02  1.56  26.47         3.78      1.43
+      4   -17.19  16.83 -0.36  34.02         5.26      1.98
+      5   -20.06  18.82 -1.24  38.88         7.29      3.05
+      6   -10.29  13.56  3.26  23.85         4.07      1.65
+      7   -18.91  25.80  6.88  44.71        13.26      5.35
+      8   -13.49  15.49  2.00  28.98         5.94      2.40
+
+(net should be close to the Elastic Net Treated-Normal changes from the v2 run)
+Spearman(gross, clock_range), n=8: 0.29
+Spearman(gross, clock_sd), n=8: 0.29
+Spearman(net, clock_range), n=8: 0.14

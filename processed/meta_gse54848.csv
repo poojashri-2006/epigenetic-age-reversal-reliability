@@ -1,0 +1,31 @@
+gsm,title,source,celltype,day
+GSM1345997,Day0_1,Human dermal fibroblast,Human dermal fibroblast,0.0
+GSM1345998,Day0_2,Human dermal fibroblast,Human dermal fibroblast,0.0
+GSM1345999,Day0_3,Human dermal fibroblast,Human dermal fibroblast,0.0
+GSM1346000,Day3_1,Intermediate reprogrammed cells,SOX2-EGFP (+) cells on day 3,3.0
+GSM1346001,Day3_2,Intermediate reprogrammed cells,SOX2-EGFP (+) cells on day 3,3.0
+GSM1346002,Day7_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 7,7.0
+GSM1346003,Day7_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 7,7.0
+GSM1346004,Day7_3,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 7,7.0
+GSM1346005,Day11_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 11,11.0
+GSM1346006,Day11_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 11,11.0
+GSM1346007,Day11_3,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 11,11.0
+GSM1346008,Day15_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 15,15.0
+GSM1346009,Day15_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 15,15.0
+GSM1346010,Day20_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 20,20.0
+GSM1346011,Day20_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 20,20.0
+GSM1346012,Day28_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 28,28.0
+GSM1346013,Day28_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 28,28.0
+GSM1346014,Day28_3,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 28,28.0
+GSM1346015,p1_1,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after TRA-1-60(+) cell sorting on day 28,
+GSM1346016,p1_2,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after TRA-1-60(+) cell sorting on day 28,
+GSM1346017,p1_3,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after TRA-1-60(+) cell sorting on day 28,
+GSM1346018,p2_1,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 2nd passage,
+GSM1346019,p2_2,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 2nd passage,
+GSM1346020,p2_3,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 2nd passage,
+GSM1346021,p3_1,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 3rd passage,
+GSM1346022,p3_2,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 3rd passage,
+GSM1346023,p3_3,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 3rd passage,
+GSM1346024,H9_1,human Embryonic stem cells,human Embryonic stem cells,
+GSM1346025,H9_2,human Embryonic stem cells,human Embryonic stem cells,
+GSM1346026,201B7,induced pluripotent stem cells,induced pluripotent stem cells,

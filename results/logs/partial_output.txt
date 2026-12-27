@@ -1,0 +1,13 @@
+Partial Spearman (controls: cohort + age extremity), within-cohort permutation p:
+  abs_err_enet   partial rho=0.144  perm p=0.0010
+  abs_err_mlp    partial rho=0.194  perm p=0.0005
+  disagree       partial rho=0.159  perm p=0.0005
+  mlp_sd         partial rho=0.238  perm p=0.0005
+
+Five farthest blood samples with metadata:
+      gsm source  age  mahal  plate gender            ethnicity
+GSM990423   UCSD 81.0  15.90      8      M Caucasian - European
+GSM990595   UCSD 90.0  13.35     11      M Caucasian - European
+GSM990452   UCSD 61.0  12.32      8      M Caucasian - European
+GSM990422   UCSD 74.0  11.91      8      F Caucasian - European
+GSM989889   UCSD 62.0  11.58      1      M Caucasian - European

@@ -1,0 +1,17 @@
+gsm,title,individual,age,cell type,treatmentstatus,Sex,dnamage,dnamageskinbloodclock,enet,mlp,mlp_sd
+GSM4227385,Person 1 SkinFibroblasts Normal,1,61.0,skin fibroblasts,Normal,Male,60.71511227,48.64121993,66.98754,69.66323,12.964561
+GSM4227386,Person 1 SkinFibroblasts Treated,1,61.0,skin fibroblasts,Treated,Male,60.85994822,47.38973504,63.716187,68.06297,12.858684
+GSM4227387,Person 2 SkinFibroblasts Normal,2,61.0,skin fibroblasts,Normal,Male,56.01490364,49.43605088,55.15743,60.030384,10.60736
+GSM4227388,Person 2 SkinFibroblasts Treated,2,61.0,skin fibroblasts,Treated,Male,56.33526874,46.27676988,55.853443,59.066753,9.573969
+GSM4227389,Person 3 SkinFibroblasts Normal,3,69.0,skin fibroblasts,Normal,Male,46.06874587,57.62751347,61.162556,61.67344,10.491873
+GSM4227390,Person 3 SkinFibroblasts Treated,3,69.0,skin fibroblasts,Treated,Male,44.17415536,58.0042782,62.725437,60.995556,10.802575
+GSM4227391,Person 4 SkinFibroblasts Normal,4,67.0,skin fibroblasts,Normal,Female,70.98830597,66.06669511,72.37788,71.98863,10.278346
+GSM4227392,Person 4 SkinFibroblasts Treated,4,67.0,skin fibroblasts,Treated,Female,65.04631117,65.82624167,72.02038,70.88889,9.875241
+GSM4227393,Person 5 VeinEndothelialCells Normal,5,48.0,vein endothelial cells,Normal,Female,37.19020838,25.80936848,22.162868,32.250423,12.139566
+GSM4227394,Person 5 VeinEndothelialCells Treated,5,48.0,vein endothelial cells,Treated,Female,31.87463357,22.05649545,20.921127,32.018257,12.553839
+GSM4227395,Person 6 VeinEndothelialCells Normal,6,47.0,vein endothelial cells,Normal,Female,24.87358643,36.77821611,28.42815,52.04936,15.769602
+GSM4227396,Person 6 VeinEndothelialCells Treated,6,47.0,vein endothelial cells,Treated,Female,24.40211263,33.88743192,31.693096,52.24729,15.779741
+GSM4227397,Person 7 VeinEndothelialCells Normal,7,49.0,vein endothelial cells,Normal,Female,50.50737144,34.21668559,27.552418,37.92101,13.682312
+GSM4227398,Person 7 VeinEndothelialCells Treated,7,49.0,vein endothelial cells,Treated,Female,42.22197751,35.960104,34.433605,40.20847,13.703114
+GSM4227399,Person 8 VeinEndothelialCells Normal,8,49.0,vein endothelial cells,Normal,Female,74.91211169,64.93475754,49.507263,56.376884,13.022206
+GSM4227400,Person 8 VeinEndothelialCells Treated,8,49.0,vein endothelial cells,Treated,Female,69.18455993,63.32946004,51.508194,57.990284,13.095175

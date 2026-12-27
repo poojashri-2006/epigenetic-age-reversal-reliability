@@ -1,0 +1,31 @@
+gsm,title,source,celltype,day,mahal,enet_age,group
+GSM1345997,Day0_1,Human dermal fibroblast,Human dermal fibroblast,0.0,20.696985,51.903744,Day0
+GSM1345998,Day0_2,Human dermal fibroblast,Human dermal fibroblast,0.0,20.730215,47.92637,Day0
+GSM1345999,Day0_3,Human dermal fibroblast,Human dermal fibroblast,0.0,20.630283,50.00892,Day0
+GSM1346000,Day3_1,Intermediate reprogrammed cells,SOX2-EGFP (+) cells on day 3,3.0,20.792253,49.517937,Day3
+GSM1346001,Day3_2,Intermediate reprogrammed cells,SOX2-EGFP (+) cells on day 3,3.0,21.026264,46.61107,Day3
+GSM1346002,Day7_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 7,7.0,20.265287,46.808067,Day7
+GSM1346003,Day7_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 7,7.0,20.052475,49.49564,Day7
+GSM1346004,Day7_3,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 7,7.0,20.382288,50.105293,Day7
+GSM1346005,Day11_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 11,11.0,20.500713,38.31133,Day11
+GSM1346006,Day11_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 11,11.0,20.287064,40.720512,Day11
+GSM1346007,Day11_3,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 11,11.0,20.062922,42.742996,Day11
+GSM1346008,Day15_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 15,15.0,23.449543,2.5676765,Day15
+GSM1346009,Day15_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 15,15.0,20.494741,30.971706,Day15
+GSM1346010,Day20_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 20,20.0,32.527916,-34.83107,Day20
+GSM1346011,Day20_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 20,20.0,32.008892,-37.244606,Day20
+GSM1346012,Day28_1,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 28,28.0,34.83499,-44.771095,Day28
+GSM1346013,Day28_2,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 28,28.0,34.213654,-34.106888,Day28
+GSM1346014,Day28_3,Intermediate reprogrammed cells,TRA-1-60(+) cells on day 28,28.0,32.26129,-35.97206,Day28
+GSM1346015,p1_1,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after TRA-1-60(+) cell sorting on day 28,,35.8121,-48.28662,p1
+GSM1346016,p1_2,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after TRA-1-60(+) cell sorting on day 28,,35.94143,-47.03192,p1
+GSM1346017,p1_3,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after TRA-1-60(+) cell sorting on day 28,,35.45718,-48.69928,p1
+GSM1346018,p2_1,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 2nd passage,,36.600624,-51.91861,p2
+GSM1346019,p2_2,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 2nd passage,,36.097515,-51.009323,p2
+GSM1346020,p2_3,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 2nd passage,,35.31041,-46.318382,p2
+GSM1346021,p3_1,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 3rd passage,,37.448647,-49.57183,p3
+GSM1346022,p3_2,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 3rd passage,,37.453014,-47.755043,p3
+GSM1346023,p3_3,Intermediate reprogrammed cells,induced pluripotent stem cells 7 days after 3rd passage,,35.81843,-43.342567,p3
+GSM1346024,H9_1,human Embryonic stem cells,human Embryonic stem cells,,36.25006,-52.093384,H9
+GSM1346025,H9_2,human Embryonic stem cells,human Embryonic stem cells,,35.26332,-49.159462,H9
+GSM1346026,201B7,induced pluripotent stem cells,induced pluripotent stem cells,,39.08353,-60.666603,201B7
