@@ -1,0 +1,63 @@
+Per-condition categories, standard vs PC panel:
+                                            standard                                    pc  n_below_std  n_below_pc
+donor days exp                                                                                                     
+O1    10.0 2.0               4 insufficient evidence         increase beyond control range            1           0
+      17.0 1.0                1 consistent reduction                1 consistent reduction            4           4
+O2    10.0 2.0                1 consistent reduction                1 consistent reduction            3           4
+      13.0 1.0   2 reduction with clock disagreement                1 consistent reduction            2           4
+           2.0   2 reduction with clock disagreement               4 insufficient evidence            1           2
+      17.0 1.0         increase beyond control range               4 insufficient evidence            0           2
+O3    10.0 2.0  5 no change beyond control variation               4 insufficient evidence            0           2
+      13.0 1.0               4 insufficient evidence         increase beyond control range            2           0
+           2.0               4 insufficient evidence                1 consistent reduction            1           4
+      15.0 1.0               4 insufficient evidence         increase beyond control range            2           0
+           2.0         increase beyond control range         increase beyond control range            0           0
+      17.0 1.0         increase beyond control range  5 no change beyond control variation            0           0
+           2.0               4 insufficient evidence               4 insufficient evidence            2           1
+● building AnnData object …
+● AnnData: 30 samples × 485577 features · 0.09% input values missing
+● predict_age · 1 clock · cpu · running…
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+● predict_age · 1 clock · 30 samples · 1.5s · cpu · results in adata.obs
+  ● pchorvath2013 (1.5s)
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 1.1s · cpu · results in adata.obs
+  ● pchannum (1.1s)
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 0.8s · cpu · results in adata.obs
+  ● pcskinandblood (0.8s)
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 30 samples · 1.3s · cpu · results in adata.obs
+  ● pcphenoage (1.3s)
+
+PC clocks on GSE54848, group means (years):
+ID_REF  pchorvath2013  pchannum  pcskinandblood  pcphenoage
+group                                                      
+Day0             36.4      55.2            31.0        72.3
+Day3             37.6      55.0            29.8        73.7
+Day7             31.8      55.8            29.2        73.2
+Day11            22.6      53.1            23.6        70.0
+Day15            10.4      41.1             9.8        56.1
+Day20             0.2      13.0            -0.5        20.5
+Day28            -0.1       5.1            -0.7         7.3
+p1               -0.0       4.5            -0.8         4.7
+p2               -0.1       3.5            -0.8         2.7
+p3               -0.1       2.4            -0.8         0.6
+H9                0.6       9.7            -0.7         4.7
+201B7             0.2       3.3            -0.8        -7.9
+
+Mean number of PC clocks outside the PC control range (of 4):
+ID_REF  below  above
+group               
+Day0      0.0    0.0
+Day3      0.0    0.5
+Day7      0.3    0.0
+Day11     3.3    0.0
+Day15     4.0    0.0
+Day20     4.0    0.0
+Day28     4.0    0.0
+p1        4.0    0.0
+p2        4.0    0.0
+p3        4.0    0.0
+H9        4.0    0.0
+201B7     4.0    0.0

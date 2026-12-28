@@ -1,0 +1,81 @@
+● building AnnData object …
+● AnnData: 96 samples × 865859 features · no missing values
+● predict_age · 1 clock · cpu · running…
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+● predict_age · 1 clock · 96 samples · 1.5s · cpu · results in adata.obs
+  ● horvath2013 (1.5s)
+    ⎿ ⚠ 19 out of 353 features (5.38%) are missing: ['cg02654291', 
+'cg02972551', 'cg09785172'], etc.
+horvath2013 OK; percent of CpGs missing: 5.38243626062323
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 1.5s · cpu · results in adata.obs
+  ● hannum (1.5s)
+    ⎿ ⚠ 6 out of 71 features (8.45%) are missing: ['cg24079702', 'cg14361627', 
+'cg07927379'], etc.
+hannum OK; percent of CpGs missing: 8.450704225352112
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 0.7s · cpu · results in adata.obs
+  ● skinandblood (0.7s)
+skinandblood OK; percent of CpGs missing: 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 0.6s · cpu · results in adata.obs
+  ● dnamphenoage (0.6s)
+dnamphenoage OK; percent of CpGs missing: 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 0.6s · cpu · results in adata.obs
+  ● altumage (0.6s)
+    ⎿ ⚠ 12 out of 20318 features (0.06%) are missing: ['cg06007645', 
+'cg11654620', 'cg13326338'], etc.
+altumage OK; percent of CpGs missing: 0.05906093119401516
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 17.1s · cpu · results in adata.obs
+  ● pchorvath2013 (17.1s)
+pchorvath2013 OK; percent of CpGs missing: 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 44.9s · cpu · results in adata.obs
+  ● pchannum (44.9s)
+pchannum OK; percent of CpGs missing: 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 19.7s · cpu · results in adata.obs
+  ● pcskinandblood (19.7s)
+pcskinandblood OK; percent of CpGs missing: 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 106.3s · cpu · results in adata.obs
+  ● pcphenoage (106.3s)
+pcphenoage OK; percent of CpGs missing: 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 4.6s · cpu · results in adata.obs
+  ● dunedinpace (4.6s)
+    ⎿ ⚠ research use only
+    ⎿ ⚠ 2 out of 20000 features (0.01%) are missing: ['cg12730843', 
+'cg10976478'], etc.
+dunedinpace OK; percent of CpGs missing: 0.01
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 3.1s · cpu · results in adata.obs
+  ● epitoc2 (3.1s)
+    ⎿ ⚠ 12 out of 163 features (7.36%) are missing: ['cg00397986', 
+'cg00466268', 'cg03603951'], etc.
+epitoc2 OK; percent of CpGs missing: 7.361963190184049
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 3.6s · cpu · results in adata.obs
+  ● stemtoc (3.6s)
+stemtoc OK; percent of CpGs missing: 0.0
+● predict_age · 1 clock · cpu · running…
+● predict_age · 1 clock · 96 samples · 14.0s · cpu · results in adata.obs
+  ● replitali (14.0s)
+replitali OK; percent of CpGs missing: 0.0
+
+          clock  MAE_untreated_fibro  ctrl_sd  ctrl_width  effects_outside_of_13  median_abs_effect_over_ctrl_sd  replicate_sign_flips_of_4
+   horvath2013                17.05     6.12       19.75                      7                            1.40                          2
+        hannum                28.12     4.66       18.64                      4                            1.18                          2
+  skinandblood                 7.95     5.43       21.82                      6                            2.08                          1
+  dnamphenoage                12.89     7.47       29.71                      5                            1.31                          1
+      altumage                18.40     4.32       17.50                      7                            3.06                          2
+ pchorvath2013                 7.54     1.86        7.11                     10                            3.57                          0
+      pchannum                14.54     1.55        6.48                      6                            1.95                          0
+pcskinandblood                 8.01     1.66        6.63                      9                            2.63                          1
+    pcphenoage                40.41     2.08        9.04                      7                            1.49                          2
+   dunedinpace                  NaN     0.09        0.28                      4                            1.77                          2
+       epitoc2                  NaN   350.53     1634.99                      2                            0.89                          1
+       stemtoc                  NaN     0.03        0.10                      5                            1.53                          3
+     replitali                  NaN     2.41        8.65                      6                            1.69                          2

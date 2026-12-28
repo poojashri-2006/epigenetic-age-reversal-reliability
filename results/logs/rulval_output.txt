@@ -1,0 +1,25 @@
+Null control pairs tested (range from the other two donors): 21
+mean clocks outside the range per pair: 0.90  (about 0.67 expected if pairs were exchangeable, n=14)
+pairs with any clock outside: 0.67
+pairs labelled 'consistent reduction' (>=3 below, none above): 0.00
+       below  above
+donor              
+O1      1.00    0.0
+O2      0.14    1.0
+O3      0.57    0.0
+
+GSE54848: mean number of clocks outside the control range, by group (of 5):
+       below  above
+group              
+Day0     0.0    0.0
+Day3     0.0    0.0
+Day7     0.7    0.3
+Day11    3.0    1.0
+Day15    3.5    1.0
+Day20    5.0    0.0
+Day28    5.0    0.0
+p1       5.0    0.0
+p2       5.0    0.0
+p3       5.0    0.0
+H9       5.0    0.0
+201B7    5.0    0.0
